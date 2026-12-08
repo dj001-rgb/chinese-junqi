@@ -1,0 +1,27 @@
+# .NET / Visual Studio / Rider 构建与个人配置产物
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.pdb
+*.cache
+publish*/
+
+# 本地运行存档、设置与崩溃日志
+saves/
+junqi_crash.log
+
+# 根目录打包输出物与临时压缩包
+/中国军旗.exe
+/中国军旗_绿色免安装版.zip
+*.zip.tmp
+
+# sounds/ 中未使用的原始音频素材（保留 27 个正式 .wav 音效与音效清单纳入版本控制）
+sounds/下棋1.mp3
+sounds/提示14.wav
+sounds/炸弹dsd1.ogg
